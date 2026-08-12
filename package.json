@@ -1,0 +1,18 @@
+{
+  "name": "portfolio_middle_course",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.2.0"
+  },
+  "dependencies": {
+    "three": "^0.185.1",
+    "tweakpane": "^4.0.5"
+  }
+}
